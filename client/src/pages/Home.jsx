@@ -72,7 +72,7 @@ export default function Home() {
 
       // Stream logs
       const source = new EventSource(
-        `http://localhost:5000/api/migration/stream/${migrationId}`
+        `https://data-migrating-tool.onrender.com/api/migration/stream/${migrationId}`
       );
 
       let count = 0;
